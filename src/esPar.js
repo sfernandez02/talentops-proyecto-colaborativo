@@ -1,0 +1,8 @@
+
+// Verificador de número par
+function esPar(n) {
+    return n % 2 === 0;
+}
+
+module.exports = { esPar };
+
